@@ -80,13 +80,15 @@ The frontiers are fitted to one year of past returns, so the returns and Sharpe 
 nifty500-risk-decomposition/
 |-- Nifty500_Risk_Decomposition.ipynb
 |-- figures/                   charts from the notebook
-|-- portfolio_extension/       results workbook, interactive 3D frontier (HTML) and charts
+|-- portfolio_extension/       workbooks, interactive 3D frontier (HTML) and charts
 |-- requirements.txt
 |-- LICENSE
 +-- README.md
 ```
 
-Raw price data is not included because it is subject to the provider's terms.
+`portfolio_extension/` has two workbooks. `NIFTY500_MPT_results.xlsx` holds the results. `NIFTY500_MPT.xlsx` is the full version, which adds the daily prices from October 2025 to October 2026 and the correlation and covariance tables.
+
+The prices come from Yahoo Finance and stay subject to its terms. The MIT License covers the code, not the data. Prices for the main notebook are not included, because it downloads them.
 
 ---
 
