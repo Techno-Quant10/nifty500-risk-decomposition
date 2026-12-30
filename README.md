@@ -90,6 +90,16 @@ Raw price data is not included because it is subject to the provider's terms.
 
 ---
 
+## How to Run
+
+1. Install the packages: `pip install -r requirements.txt`.
+2. Download the list of Nifty 500 stocks (`ind_nifty500list.csv`) from the [NSE website](https://www.nseindia.com/static/products-services/indices-nifty500-index) and save it next to the notebook. The notebook adds the `.NS` ending that Yahoo Finance needs.
+3. Open the notebook and run the cells in order. Prices are downloaded from Yahoo Finance.
+
+The results will differ slightly from those shown here, because NSE updates the list and new prices are added every day.
+
+---
+
 ## Applications
 
 This project can be used for:
