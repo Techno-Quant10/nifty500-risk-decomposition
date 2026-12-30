@@ -14,9 +14,9 @@ This project estimates the extent to which the risk of each stock is driven by o
 
 For each stock, daily returns are regressed against the Nifty500 benchmark using a CAPM framework:
 
-\[
+$$
 R_i = \alpha + \beta R_m + \epsilon
-\]
+$$
 
 Where:
 
@@ -108,4 +108,4 @@ This project is intended for educational and research purposes only and should n
 
 ---
 
-**Author:** Navon Isaac
+**Author:** Navon Isaac Shapurkar
